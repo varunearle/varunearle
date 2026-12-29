@@ -13,7 +13,7 @@
 <a href="https://github.com/varunearle/-AgentGate"><img src="assets/agentgate.svg" width="100%" alt="AgentGate: risky AI agent actions wait until your phone says yes. TypeScript and MCP."></a>
 <a href="https://github.com/varunearle/crowd-aware-journey-planner"><img src="assets/seatwise.svg" width="100%" alt="Seatwise: shows how packed the bus will be before you board. React and TypeScript."></a>
 
-Try SENTINEL AI in the [live demo](https://sentinel-ai-eight-psi.vercel.app). It runs on a simulated home.
+**Try them live:** [SENTINEL AI](https://sentinel-ai-eight-psi.vercel.app) (simulated home) / [Slopsquatting Guard](https://slopsquatting-guard.onrender.com) (first load can take a minute) / [AgentGate](https://varunearle.github.io/-AgentGate/) / [Seatwise](https://varunearle.github.io/crowd-aware-journey-planner/) (simulated crowds)
 
 <img src="assets/stack.svg" width="100%" alt="Stack: Python, TypeScript, C++, JavaScript, React, Next.js, Three.js, Tailwind, FastAPI, Node.js, Supabase, PostgreSQL, Socket.io, Claude API, Gemini API, scikit-learn, pandas, NumPy.">
 
