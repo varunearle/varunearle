@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Earle Varun Sai. I build full-stack products and AI tools that ship. Open to internships.">
+<img src="assets/cover.svg" width="100%" alt="Earle Varun Sai. I build full-stack products and AI tools that ship. Open to internships.">
 
 I'm a B.Tech CSE student (AI & ML) at **GITAM, Visakhapatnam**. I take products from idea to live: design, frontend, backend, AI and tests. I've won **5 hackathons**, most recently placing **3rd of about 140 teams**.
 
@@ -8,19 +8,19 @@ I'm looking for a **software engineering or AI/ML internship**. The fastest way 
 
 Every project below is online. Open one and try it.
 
-<a href="https://sentinel-ai-eight-psi.vercel.app"><img src="assets/sentinel.svg" width="100%" alt="SENTINEL AI baits smart home attackers with a decoy camera, then blocks them. 3rd of about 140 teams. 421 automated tests."></a>
+<a href="https://sentinel-ai-eight-psi.vercel.app"><img src="assets/project-sentinel.svg" width="100%" alt="SENTINEL AI baits smart home attackers with a decoy camera, then blocks them. 3rd of about 140 teams. 421 automated tests."></a>
 
 [Live demo](https://sentinel-ai-eight-psi.vercel.app) (simulated home) | [Code](https://github.com/varunearle/sentinel-ai)
 
-<a href="https://varunearle.github.io/-AgentGate/"><img src="assets/agentgate.svg" width="100%" alt="AgentGate: AI agents need a signed yes from your phone for anything risky."></a>
+<a href="https://varunearle.github.io/-AgentGate/"><img src="assets/project-agentgate.svg" width="100%" alt="AgentGate: AI agents need a signed yes from your phone for anything risky."></a>
 
 [Live demo](https://varunearle.github.io/-AgentGate/) | [Code](https://github.com/varunearle/-AgentGate)
 
-<a href="https://slopsquatting-guard.onrender.com"><img src="assets/slopsquatting.svg" width="100%" alt="Slopsquatting Guard stops fake packages that AI tools invent, before you install them."></a>
+<a href="https://slopsquatting-guard.onrender.com"><img src="assets/project-slopsquatting.svg" width="100%" alt="Slopsquatting Guard stops fake packages that AI tools invent, before you install them."></a>
 
 [Live demo](https://slopsquatting-guard.onrender.com) (can take a minute to wake up) | [Code](https://github.com/varunearle/slopsquatting-guard)
 
-<a href="https://varunearle.github.io/crowd-aware-journey-planner/"><img src="assets/seatwise.svg" width="100%" alt="Seatwise plans bus trips by how crowded they will be, not only how fast."></a>
+<a href="https://varunearle.github.io/crowd-aware-journey-planner/"><img src="assets/project-seatwise.svg" width="100%" alt="Seatwise plans bus trips by how crowded they will be, not only how fast."></a>
 
 [Live demo](https://varunearle.github.io/crowd-aware-journey-planner/) (simulated crowds) | [Code](https://github.com/varunearle/crowd-aware-journey-planner)
 
@@ -42,4 +42,4 @@ Every project below is online. Open one and try it.
 
 ## Activity
 
-<img src="assets/pulse.svg" width="100%" alt="My GitHub contributions over the last year, as a bar for each week">
+<img src="assets/activity.svg" width="100%" alt="My GitHub contributions over the last year, as a bar for each week">

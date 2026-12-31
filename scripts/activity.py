@@ -1,6 +1,6 @@
-"""Draws the last year of GitHub contributions as a pulse chart (assets/pulse.svg).
+"""Draws the last year of GitHub contributions as a activity chart (assets/activity.svg).
 
-Run by .github/workflows/pulse.yml every day. Uses only the standard library.
+Run by .github/workflows/activity.yml every day. Uses only the standard library.
 Pass a JSON file of {"YYYY-MM-DD": count} to draw from saved data instead.
 """
 import datetime as dt
@@ -62,7 +62,7 @@ def draw(days):
             months += text(left + last_x, 344, 26, f"{d:%b}", INK)
         seen = d.month
     label = f"{total:,} contributions in the last year"
-    (ROOT / "assets/pulse.svg").write_text(
+    (ROOT / "assets/activity.svg").write_text(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} 380" width="{w}" height="380" role="img" aria-label="{label}">'
         f'<title>{label}</title><rect width="{w}" height="380" rx="14" fill="{PAPER}"/>{bars}{months}'
         f'{text(56, 92, 60, f"{total:,}", INK, "big")}{text(56, 132, 30, "contributions in the last year", INK)}</svg>')
